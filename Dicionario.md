@@ -1,7 +1,7 @@
 # Atores
 
 * Cliente - Individuo que possivelmente vai consumir produtos na lanchonete
-* Ponto de acesso - Dispositivo físico utilizado para acesso ao sistema de gerenciamento, criação, atualização e acompanhamento de pedido 
+* Sistema - Sistema de gerenciamento, criação, atualização, pagamento e acompanhamento de pedido
 * Cozinha - Area responsável por receber, preparar, atualizar e entregar o pedido quando estiver pronto
 
 # Objetos de trabalho
